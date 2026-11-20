@@ -1,0 +1,28 @@
+<initial setup>
+cd ~/E2E-simulation
+sh install.sh
+source ~/.bashrc
+colcon build
+source /opt/ros/humble/setup.bash
+source install/local_setup.bash
+
+<command>
+gazebo ./src/simulation_pkg/worlds/track.world --verbose -s libgazebo_ros_factory.so
+
+ros2 run simulation_pkg load_ego_car_node
+ros2 run e2e_pkg resnet18_node
+ros2 run simulation_pkg sim_simulation_sender_node 
+
+
+
+
+https://yogyui.tistory.com/entry/ROS2-Gazebo-Classic-SetGet-Entity-Pose-by-Calling-ROS2-Service
+
+<plugin name="gazebo_ros_state" filename="libgazebo_ros_state.so">
+  <ros>
+    <namespace>/gazebo</namespace>
+  </ros>
+  <update_rate>1.0</update_rate>
+</plugin>
+
+ros2 service call /gazebo/get_entity_state gazebo_msgs/GetEntityState '{name: ego_vehicle, reference_frame: world}'

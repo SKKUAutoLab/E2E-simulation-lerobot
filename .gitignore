@@ -1,0 +1,13 @@
+# Python bytecode caches. The compiled libraries under */lib/*.pyc are
+# loaded at runtime via get_pyc() and ARE tracked, so do not ignore *.pyc.
+__pycache__/
+
+# colcon workspace artifacts
+/build/
+/install/
+/log/
+
+# Runtime data: weights are downloaded from the HF Hub (see README section 4),
+# output/ is written by smolvla_node.py
+/weights/
+/output/

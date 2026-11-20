@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+title: "E2E-simulation-lerobot"
+message: "If you use this software, please cite it as below."
+type: software
+authors:
+- family-names: "Nguyen"
+  given-names: "Huy-Hung"
+  email: huyhung411991@gmail.com
+  orcid: "https://orcid.org/0000-0001-5394-9381"
+  affiliation: Sungkyunkwan University
+repository-code: https://github.com/SKKUAutoLab/E2E-simulation-lerobot
+license: MIT
+commit: 
+version: 1.0.0
+date-released: '2026/11'
